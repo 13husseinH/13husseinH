@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="HUSSEIN /hoo-SAYN/">
+<img src="assets/hero.svg?v=4" width="100%" alt="HUSSEIN /hoo-SAYN/">
 
 ## Projects
 
