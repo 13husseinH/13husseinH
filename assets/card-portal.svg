@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2120 680" role="img" aria-label="Senior Design Management System: developer on the deployed University of Michigan-Dearborn Senior Design portal at seniordesign.engin.umd.umich.edu.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 380" role="img" aria-label="Senior Design Management System: developer on the deployed University of Michigan-Dearborn Senior Design portal at seniordesign.engin.umd.umich.edu.">
   <style>
     .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
   </style>
   <defs><clipPath id="win"><rect x="1132" y="48" width="940" height="527" rx="12"/></clipPath></defs>
-  <rect x="1" y="1" width="2118" height="678" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="1" y="1" width="1038" height="378" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 
-  <text class="mono" x="48" y="78" font-size="19" letter-spacing="3" fill="#39c5cf">DEVELOPER · DEPLOYED</text>
-  <text class="sans" x="48" y="152" font-size="46" font-weight="700" fill="#e6edf3">Senior Design Management System</text>
-  <g class="sans" font-size="25" fill="#8b949e">
-    <text x="48" y="218">The University of Michigan-Dearborn Senior Design portal:</text>
-    <text x="48" y="258">organizations submit project ideas, faculty review them,</text>
-    <text x="48" y="298">and student teams build them each semester.</text>
+  <text class="sans" x="48" y="56" font-size="40" font-weight="700" fill="#e6edf3">Senior Design<tspan x="48" dy="42">Management System</tspan></text>
+  <g class="sans" font-size="23" fill="#abb5c0">
+    <text x="48" y="150">UM-Dearborn’s portal for project</text>
+    <text x="48" y="188">proposals, team assignments,</text>
+    <text x="48" y="226">and evaluations.</text>
   </g>
-  <text class="mono" x="48" y="368" font-size="24" fill="#39c5cf" text-decoration="underline">seniordesign.engin.umd.umich.edu ↗</text>
-  <text class="mono" x="48" y="634" font-size="19" letter-spacing="2" fill="#6e7681">TYPESCRIPT · REACT · EXPRESS · POSTGRESQL</text>
+  <text class="mono" x="48" y="330" font-size="19" letter-spacing="2" fill="#919ca8">TYPESCRIPT · REACT · EXPRESS · POSTGRESQL</text>
 
+  <g transform="translate(638 76) scale(.3766) translate(-1132 -48)">
+    <animate attributeName="opacity" values="1;0.78;1" begin="3.8s" dur="0.5s"/>
   <g clip-path="url(#win)">
     <rect x="1132" y="48" width="940" height="527" fill="#05070a"/>
     <rect x="1132" y="48" width="940" height="38" fill="#161b22"/>
@@ -28,6 +28,7 @@
   <rect x="1216" y="56" width="840" height="22" rx="11" fill="#0d1117"/>
   <text class="mono" x="1232" y="72" font-size="14" fill="#8b949e">seniordesign.engin.umd.umich.edu</text>
 
-  <circle cx="1138" cy="628" r="6" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
-  <text class="mono" x="1156" y="635" font-size="20" fill="#e6edf3">DEPLOYED <tspan fill="#8b949e">· university server · team of 4</tspan></text>
+  </g>
+  <circle cx="645" cy="323" r="6" fill="#3fb950"><animate attributeName="opacity" begin="3.8s" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="665" y="330" font-size="20" fill="#39c5cf">Live university portal ↗</text>
 </svg>
