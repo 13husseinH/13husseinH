@@ -1,5 +1,3 @@
-<img src="assets/hero.svg?v=4" width="100%" alt="HUSSEIN /hoo-SAYN/">
-
 ## Projects
 
 <p align="center">
