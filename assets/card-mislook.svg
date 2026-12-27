@@ -1,47 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" role="img" aria-label="Mislook: Edit an image to fool an AI. The smaller the change, the more points you earn.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" role="img" aria-label="Mislook: Tests how vision AI reads images, and how small edits change what it sees.">
   <style>
     .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
   </style>
   <rect x="1" y="1" width="1038" height="378" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 
-  <text class="sans" x="48" y="94" font-size="42" font-weight="700" fill="#e6edf3">Mislook</text>
-  <g class="sans" font-size="23" fill="#abb5c0">
-    <text x="48" y="150">Edit an image to fool an AI.</text>
-    <text x="48" y="188">The smaller the change,</text>
-    <text x="48" y="226">the more points you earn.</text>
+  <text class="sans" x="48" y="92" font-size="48" font-weight="700" fill="#e6edf3">Mislook</text>
+  <g class="sans" font-size="30" fill="#abb5c0">
+    <text x="48" y="148">Tests how vision AI reads images,</text>
+    <text x="48" y="188">and how small edits change</text>
+    <text x="48" y="228">what it sees.</text>
   </g>
-  <text class="mono" x="48" y="330" font-size="19" letter-spacing="2" fill="#919ca8">PYTHON · COMPUTER VISION</text>
+  <text class="mono" x="48" y="330" font-size="22" fill="#919ca8">PYTHON · COMPUTER VISION</text>
 
-  <!-- panel: attention heatmap -->
   <rect x="638" y="62" width="354" height="226" rx="12" fill="#05070a" stroke="#30363d"/>
-  <g transform="translate(656 80)">
-    <!-- 6 x 5 grid of cells -->
-    <g fill="#161b22">
-      <rect x="0" y="0" width="38" height="36" rx="3"/><rect x="40" y="0" width="38" height="36" rx="3"/><rect x="80" y="0" width="38" height="36" rx="3"/><rect x="120" y="0" width="38" height="36" rx="3"/><rect x="160" y="0" width="38" height="36" rx="3"/><rect x="200" y="0" width="38" height="36" rx="3"/>
-      <rect x="0" y="38" width="38" height="36" rx="3"/><rect x="40" y="38" width="38" height="36" rx="3"/><rect x="80" y="38" width="38" height="36" rx="3"/><rect x="120" y="38" width="38" height="36" rx="3"/><rect x="160" y="38" width="38" height="36" rx="3"/><rect x="200" y="38" width="38" height="36" rx="3"/>
-      <rect x="0" y="76" width="38" height="36" rx="3"/><rect x="40" y="76" width="38" height="36" rx="3"/><rect x="80" y="76" width="38" height="36" rx="3"/><rect x="120" y="76" width="38" height="36" rx="3"/><rect x="160" y="76" width="38" height="36" rx="3"/><rect x="200" y="76" width="38" height="36" rx="3"/>
-      <rect x="0" y="114" width="38" height="36" rx="3"/><rect x="40" y="114" width="38" height="36" rx="3"/><rect x="80" y="114" width="38" height="36" rx="3"/><rect x="120" y="114" width="38" height="36" rx="3"/><rect x="160" y="114" width="38" height="36" rx="3"/><rect x="200" y="114" width="38" height="36" rx="3"/>
-      <rect x="0" y="152" width="38" height="36" rx="3"/><rect x="40" y="152" width="38" height="36" rx="3"/><rect x="80" y="152" width="38" height="36" rx="3"/><rect x="120" y="152" width="38" height="36" rx="3"/><rect x="160" y="152" width="38" height="36" rx="3"/><rect x="200" y="152" width="38" height="36" rx="3"/>
-    </g>
-    <!-- hot cells: model attends to the background corner -->
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="4.5s" dur="0.8s" fill="freeze"/>
-      <rect x="200" y="0" width="38" height="36" rx="3" fill="#f85149"/>
-      <rect x="160" y="0" width="38" height="36" rx="3" fill="#da3633" opacity="0.8"/>
-      <rect x="200" y="38" width="38" height="36" rx="3" fill="#da3633" opacity="0.8"/>
-      <rect x="160" y="38" width="38" height="36" rx="3" fill="#d29922" opacity="0.6"/>
-      <rect x="120" y="0" width="38" height="36" rx="3" fill="#d29922" opacity="0.45"/>
-      <rect x="200" y="76" width="38" height="36" rx="3" fill="#d29922" opacity="0.45"/>
-    </g>
-    <!-- the actual object, barely used -->
-    <rect x="38" y="74" width="82" height="116" rx="4" fill="#39c5cf" fill-opacity="0.08" stroke="#39c5cf" stroke-width="2" stroke-dasharray="6 5"/>
-    <text class="mono" x="44" y="181" font-size="12" fill="#39c5cf">OBJECT</text>
-    <text class="mono" x="252" y="22" font-size="11" fill="#8b949e">hi</text>
-    <text class="mono" x="252" y="186" font-size="11" fill="#8b949e">lo</text>
-    <rect x="270" y="6" width="8" height="180" rx="4" fill="#161b22"/>
-    <rect x="270" y="6" width="8" height="60" rx="4" fill="#f85149"/>
-  </g>
+  <g><rect x="656" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="700" y="109" width="20" height="20" rx="2" fill="#17414a"/><rect x="722" y="109" width="20" height="20" rx="2" fill="#17414a"/><rect x="744" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="766" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="131" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="131" width="20" height="20" rx="2" fill="#17414a"/><rect x="700" y="131" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="722" y="131" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="744" y="131" width="20" height="20" rx="2" fill="#17414a"/><rect x="766" y="131" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="153" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="153" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="700" y="153" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="722" y="153" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="744" y="153" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="766" y="153" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="175" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="175" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="700" y="175" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="722" y="175" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="744" y="175" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="766" y="175" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="197" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="197" width="20" height="20" rx="2" fill="#17414a"/><rect x="700" y="197" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="722" y="197" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="744" y="197" width="20" height="20" rx="2" fill="#17414a"/><rect x="766" y="197" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="700" y="219" width="20" height="20" rx="2" fill="#17414a"/><rect x="722" y="219" width="20" height="20" rx="2" fill="#17414a"/><rect x="744" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="766" y="219" width="20" height="20" rx="2" fill="#161b22"/></g>
+  <path d="M788 175L836 106M788 175L836 152M788 175L836 198M788 175L836 244M836 106L893 129M836 106L893 175M836 106L893 221M836 152L893 129M836 152L893 175M836 152L893 221M836 198L893 129M836 198L893 175M836 198L893 221M836 244L893 129M836 244L893 175M836 244L893 221M893 129L950 143M893 129L950 207M893 175L950 143M893 175L950 207M893 221L950 143M893 221L950 207" stroke="#2b333d" stroke-width="1.5" fill="none"/>
+  <g fill="#0d1117" stroke="#6e7681" stroke-width="2.5"><circle cx="836" cy="106" r="8"/><circle cx="836" cy="152" r="8"/><circle cx="836" cy="198" r="8"/><circle cx="836" cy="244" r="8"/><circle cx="893" cy="129" r="8"/><circle cx="893" cy="175" r="8"/><circle cx="893" cy="221" r="8"/><circle cx="950" cy="143" r="12"/><circle cx="950" cy="207" r="12"/></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.3s" fill="freeze"/><rect x="722" y="131" width="20" height="20" rx="2" fill="#f85149"/><rect x="718" y="127" width="28" height="28" rx="4" fill="none" stroke="#f85149" stroke-width="2"/></g>
+  <path d="M744 142L836 106L893 175L950 207" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" fill="none" stroke="#f85149" stroke-width="3"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1s" dur="0.8s" fill="freeze"/></path>
+  <path d="M744 142L836 198L893 221L950 207" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" fill="none" stroke="#f85149" stroke-width="3"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1s" dur="0.8s" fill="freeze"/></path>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.3s" fill="freeze"/><g fill="#f85149"><circle cx="836" cy="106" r="8"/><circle cx="836" cy="198" r="8"/><circle cx="893" cy="175" r="8"/><circle cx="893" cy="221" r="8"/></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.3s" fill="freeze"/><circle cx="950" cy="207" r="13" fill="#3fb950"/></g>
 
-  <text class="mono" x="638" y="330" font-size="20" fill="#e6edf3">AI guess: <tspan fill="#3fb950">CHANGED ✓</tspan></text>
+  <text class="mono" x="638" y="330" font-size="22" fill="#e6edf3">1 edit → <tspan fill="#3fb950">NEW ANSWER</tspan></text>
 </svg>
