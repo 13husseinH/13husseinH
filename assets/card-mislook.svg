@@ -1,27 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" role="img" aria-label="Mislook: Tests how vision AI reads images, and how small edits change what it sees.">
-  <style>
-    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-  </style>
-  <rect x="1" y="1" width="1038" height="378" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-
-  <text class="sans" x="48" y="92" font-size="48" font-weight="700" fill="#e6edf3">Mislook</text>
-  <g class="sans" font-size="30" fill="#abb5c0">
-    <text x="48" y="148">Tests how vision AI reads images,</text>
-    <text x="48" y="188">and how small edits change</text>
-    <text x="48" y="228">what it sees.</text>
-  </g>
-  <text class="mono" x="48" y="330" font-size="22" fill="#919ca8">PYTHON · COMPUTER VISION</text>
-
-  <rect x="638" y="62" width="354" height="226" rx="12" fill="#05070a" stroke="#30363d"/>
-  <g><rect x="656" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="700" y="109" width="20" height="20" rx="2" fill="#17414a"/><rect x="722" y="109" width="20" height="20" rx="2" fill="#17414a"/><rect x="744" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="766" y="109" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="131" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="131" width="20" height="20" rx="2" fill="#17414a"/><rect x="700" y="131" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="722" y="131" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="744" y="131" width="20" height="20" rx="2" fill="#17414a"/><rect x="766" y="131" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="153" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="153" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="700" y="153" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="722" y="153" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="744" y="153" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="766" y="153" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="175" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="175" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="700" y="175" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="722" y="175" width="20" height="20" rx="2" fill="#39c5cf"/><rect x="744" y="175" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="766" y="175" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="197" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="197" width="20" height="20" rx="2" fill="#17414a"/><rect x="700" y="197" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="722" y="197" width="20" height="20" rx="2" fill="#1f7f8a"/><rect x="744" y="197" width="20" height="20" rx="2" fill="#17414a"/><rect x="766" y="197" width="20" height="20" rx="2" fill="#161b22"/><rect x="656" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="678" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="700" y="219" width="20" height="20" rx="2" fill="#17414a"/><rect x="722" y="219" width="20" height="20" rx="2" fill="#17414a"/><rect x="744" y="219" width="20" height="20" rx="2" fill="#161b22"/><rect x="766" y="219" width="20" height="20" rx="2" fill="#161b22"/></g>
-  <path d="M788 175L836 106M788 175L836 152M788 175L836 198M788 175L836 244M836 106L893 129M836 106L893 175M836 106L893 221M836 152L893 129M836 152L893 175M836 152L893 221M836 198L893 129M836 198L893 175M836 198L893 221M836 244L893 129M836 244L893 175M836 244L893 221M893 129L950 143M893 129L950 207M893 175L950 143M893 175L950 207M893 221L950 143M893 221L950 207" stroke="#2b333d" stroke-width="1.5" fill="none"/>
-  <g fill="#0d1117" stroke="#6e7681" stroke-width="2.5"><circle cx="836" cy="106" r="8"/><circle cx="836" cy="152" r="8"/><circle cx="836" cy="198" r="8"/><circle cx="836" cy="244" r="8"/><circle cx="893" cy="129" r="8"/><circle cx="893" cy="175" r="8"/><circle cx="893" cy="221" r="8"/><circle cx="950" cy="143" r="12"/><circle cx="950" cy="207" r="12"/></g>
-  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.3s" fill="freeze"/><rect x="722" y="131" width="20" height="20" rx="2" fill="#f85149"/><rect x="718" y="127" width="28" height="28" rx="4" fill="none" stroke="#f85149" stroke-width="2"/></g>
-  <path d="M744 142L836 106L893 175L950 207" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" fill="none" stroke="#f85149" stroke-width="3"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1s" dur="0.8s" fill="freeze"/></path>
-  <path d="M744 142L836 198L893 221L950 207" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" fill="none" stroke="#f85149" stroke-width="3"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1s" dur="0.8s" fill="freeze"/></path>
-  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.3s" fill="freeze"/><g fill="#f85149"><circle cx="836" cy="106" r="8"/><circle cx="836" cy="198" r="8"/><circle cx="893" cy="175" r="8"/><circle cx="893" cy="221" r="8"/></g></g>
-  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.3s" fill="freeze"/><circle cx="950" cy="207" r="13" fill="#3fb950"/></g>
-
-  <text class="mono" x="638" y="330" font-size="22" fill="#e6edf3">1 edit → <tspan fill="#3fb950">NEW ANSWER</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="Mislook: Tests how edits change AI vision">
+  <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect x="1" y="1" width="798" height="198" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="36" y="36" width="128" height="128" rx="26" fill="#161b22"/>
+  <g transform="translate(40 40)"><path d="M10 60C28 36 44 28 60 28S92 36 110 60C92 84 76 92 60 92S28 84 10 60Z" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linejoin="round"/><path fill="#a78bfa" d="M44 44h15v15h-15zM44 61h15v15h-15zM61 61h15v15h-15z"/><rect x="61" y="44" width="15" height="15" fill="#a78bfa"/><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.4s" fill="freeze"/><rect x="61" y="44" width="15" height="15" fill="#f85149"/></g></g>
+  <text x="196" y="93" font-size="46" font-weight="700" fill="#e6edf3">Mislook</text>
+  <text x="196" y="142" font-size="33" fill="#b6c0ca">Tests how edits change AI vision</text>
 </svg>
