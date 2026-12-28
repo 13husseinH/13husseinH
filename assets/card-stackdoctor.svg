@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="StackDoctor: Finds broken Docker connections">
-  <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect x="1" y="1" width="798" height="198" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <rect x="36" y="36" width="128" height="128" rx="26" fill="#161b22"/>
-  <g transform="translate(40 40)"><g fill="none" stroke="#39c5cf" stroke-width="7"><rect x="10" y="43" width="29" height="34" rx="7"/><rect x="81" y="43" width="29" height="34" rx="7"/></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.4s" fill="freeze"/><path d="M53 53L67 67M67 53L53 67" stroke="#f85149" stroke-width="7" stroke-linecap="round"/></g></g>
-  <text x="196" y="93" font-size="46" font-weight="700" fill="#e6edf3">StackDoctor</text>
-  <text x="196" y="142" font-size="33" fill="#b6c0ca">Finds broken Docker connections</text>
-</svg>
