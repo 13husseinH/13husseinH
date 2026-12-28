@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="OBD-AutoInsight: Ranks car fault codes by priority">
-  <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect x="1" y="1" width="798" height="198" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <rect x="36" y="36" width="128" height="128" rx="26" fill="#161b22"/>
-  <g transform="translate(40 40)"><rect x="18" y="28" width="0" height="17" rx="5" fill="#f85149"><animate attributeName="width" from="0" to="84" begin="0.5s" dur="0.5s" fill="freeze"/></rect><rect x="18" y="52" width="0" height="17" rx="5" fill="#d29922"><animate attributeName="width" from="0" to="58" begin="0.7s" dur="0.5s" fill="freeze"/></rect><rect x="18" y="76" width="0" height="17" rx="5" fill="#3fb950"><animate attributeName="width" from="0" to="34" begin="0.9s" dur="0.5s" fill="freeze"/></rect></g>
-  <text x="196" y="93" font-size="46" font-weight="700" fill="#e6edf3">OBD-AutoInsight</text>
-  <text x="196" y="142" font-size="33" fill="#b6c0ca">Ranks car fault codes by priority</text>
-</svg>
